@@ -1,6 +1,6 @@
 {
   "name": "@ducvu/dsh-tokeneconomizer-plugin",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "TokenEconomizer for DeepSeek Harness: micro-skills learned across sessions, evidence-gated tool pruning, and a failure-loop guard for the agent loop",
   "icon": "./icon.svg",
   "type": "module",
@@ -32,7 +32,7 @@
   },
   "engines": {
     "node": "^22.19.0 || >=24",
-    "dsh": ">=0.2.1-rc.1 <0.3.0"
+    "dsh": ">=0.2.1-rc.1 <0.4.0"
   },
   "keywords": [
     "deepseek-harness",

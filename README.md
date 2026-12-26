@@ -23,7 +23,7 @@ default, matching upstream — turn them on once the repository has a few sessio
 
 ## Requirements
 
-- DSH `>=0.2.1-rc.1 <0.4.0`
+- DSH `>=0.2.1-rc.1 <0.5.0-0`
 - Node `^22.19.0 || >=24`
 - Any OS Node runs on — no native dependencies, no build step
 
